@@ -109,7 +109,7 @@ struct SYSTEM_PROCESS_INFORMATION
 };
 
 
-typedef NTSTATUS (WINAPI *NTSystemInformationQuery)(
+using NTSystemInformationQuery = NTSTATUS (WINAPI *)(
     SYSTEM_INFORMATION_CLASS SystemInformationClass,
     PVOID                    SystemInformation,
     ULONG                    SystemInformationLength,

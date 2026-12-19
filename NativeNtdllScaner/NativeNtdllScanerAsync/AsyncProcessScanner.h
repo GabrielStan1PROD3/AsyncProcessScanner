@@ -27,10 +27,15 @@ private:
 public:
 	AsyncProcessScanner();
 	BOOL InitScanner();
-	static const wchar_t* _stateEnumParser(ULONG stateEnumValue) noexcept;
 	~AsyncProcessScanner();
 	BOOL StartThreading();
+	
+	AsyncProcessScanner(const AsyncProcessScanner& other) = delete;
+	AsyncProcessScanner& operator =(const AsyncProcessScanner& other) = delete;
+	AsyncProcessScanner( AsyncProcessScanner&& other)noexcept = delete;
+	AsyncProcessScanner& operator =( AsyncProcessScanner&& other) noexcept = delete;
 private:
+	static const wchar_t* _stateEnumParser(ULONG stateEnumValue) noexcept;
 	BOOL _partitionWork() noexcept;
 	static VOID  CALLBACK _workerCallback(PTP_CALLBACK_INSTANCE instance, PVOID context, PTP_WORK work);
 };
