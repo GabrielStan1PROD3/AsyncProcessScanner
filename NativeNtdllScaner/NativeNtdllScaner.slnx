@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NativeNtdllScanerAsync/NativeNtdllScanerAsync.vcxproj" Id="1b5e29c4-7e94-4e13-9992-cb7f12f11e30" />
+</Solution>
